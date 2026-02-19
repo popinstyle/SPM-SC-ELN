@@ -1,0 +1,520 @@
+Gramicidin D
+Cyclosporine
+Cyanocobalamin
+Ascorbic acid
+Glutamic acid
+Calcifediol
+Ergocalciferol
+Folic acid
+Vitamin A
+Vitamin E
+Pyridoxine
+Lipoic acid
+Cholecalciferol
+Masoprocol
+Amphetamine
+Lorazepam
+Ethchlorvynol
+Tramadol
+Succinylcholine
+Remikiren
+Bethanidine
+Isoetharine
+Temazepam
+Methyclothiazide
+Aminosalicylic acid
+Butabarbital
+Butalbital
+Terconazole
+Calcium acetate
+Sulfisoxazole
+Pamidronic acid
+Morphine
+Dapiprazole
+Tranexamic acid
+Chlorthalidone
+Pentobarbital
+Valproic acid
+Floxuridine
+Calcium glucoheptonate
+Hydromorphone
+Methadone
+Nitrofural
+Metixene
+Aminohippuric acid
+Clobazam
+Aztreonam
+Meprobamate
+Trihexyphenidyl
+Beclomethasone dipropionate
+Phenylpropanolamine
+Sorafenib
+Zoledronic acid
+Eszopiclone
+Alprazolam
+Carbamoylcholine
+Secobarbital
+Miglustat
+Zolpidem
+Nitric Oxide
+Bendroflumethiazide
+Dipivefrin
+Framycetin
+Clomocycline
+Meperidine
+Methscopolamine bromide
+Dronabinol
+Celecoxib
+Gallamine triethiodide
+Oxycodone
+Phenindione
+Levallorphan
+Acetyldigitoxin
+Aminocaproic acid
+Anisotropine methylbromide
+Metolazone
+Tolnaftate
+Cinchocaine
+Adinazolam
+Azelaic acid
+Acetohydroxamic acid
+Perflutren
+Benzthiazide
+Cephalexin
+Atropine
+Sulfamethizole
+Valaciclovir
+Fluocinolone acetonide
+Medroxyprogesterone acetate
+Cyclothiazide
+Butorphanol
+Paramethadione
+Niacin
+Clorazepic acid
+Alendronic acid
+Dexmedetomidine
+Butoconazole
+Dextropropoxyphene
+Leucovorin
+Dyphylline
+Pentazocine
+Magnesium sulfate
+Estrone
+Flumethasone
+Sulfametopyrazine
+Galantamine
+Isoflurophate
+Moricizine
+Amphotericin B
+Midazolam
+Pentosan polysulfate
+Flurazepam
+Eplerenone
+Amprenavir
+Naltrexone
+Sufentanil
+Apomorphine
+Clodronic acid
+Atracurium besylate
+Naftifine
+Meclizine
+Gadobenic acid
+Modafinil
+Deferoxamine
+Isoflurane
+Potassium chloride
+Methimazole
+Metyrosine
+Clavulanic acid
+Olopatadine
+Hydrocortamate
+Clidinium
+Hydroflumethiazide
+Nalidixic acid
+Mefenamic acid
+Uracil mustard
+Halazepam
+Alfentanil
+Colistin
+Dicyclomine
+Minaprine
+Fentanyl
+Rosoxacin
+Carprofen
+Diazepam
+Phenmetrazine
+Oxazepam
+Nalbuphine
+Flurandrenolide
+Methylphenobarbital
+Levorphanol
+Aminolevulinic acid
+Benzphetamine
+Isosorbide dinitrate
+Risedronic acid
+Pemirolast
+Mechlorethamine
+Sulfapyridine
+Triazolam
+Ethanol
+Remifentanil
+Etacrynic acid
+Cocaine
+Buprenorphine
+Salicylic acid
+Diethylpropion
+Meclofenamic acid
+Methantheline
+Acetylsalicylic acid
+Felbamate
+Hydrocodone
+Zaleplon
+Edetic acid
+Methyl aminolevulinate
+Cyclacillin
+Hydroxyurea
+Letrozole
+Glyburide
+Isosorbide mononitrate
+Trichlormethiazide
+Phylloquinone
+Mycophenolic acid
+Methoxyflurane
+Cerulenin
+Echothiophate
+Azlocillin
+Acetophenazine
+Melatonin
+Clonazepam
+Perhexiline
+Etidronic acid
+Pilocarpine
+Benzocaine
+Deserpidine
+Pentolinium
+Butenafine
+Ouabain
+Dimethyl sulfoxide
+Hesperetin
+Oxamniquine
+Capecitabine
+Arbutamine
+Quinacrine
+Methyprylon
+Trilostane
+Chlorpheniramine
+Trimethaphan
+Phenacemide
+Prednicarbate
+Tiludronic acid
+Diclofenamide
+Sertaconazole
+Thiamylal
+Trimetrexate
+Calcium chloride
+Arsenic trioxide
+Podofilox
+Rescinnamine
+Ifosfamide
+Desflurane
+Dexfenfluramine
+Oxymorphone
+Zopiclone
+Ridogrel
+Dezocine
+Ketamine
+Levacetylmethadol
+Chloroxine
+Decamethonium
+Ergometrine
+Lisdexamfetamine
+Hydralazine
+Nelarabine
+Lumiracoxib
+Tetracosactide
+Glisoxepide
+Bismuth subsalicylate
+Sulfacytine
+Rolitetracycline
+Oxtriphylline
+Polythiazide
+Quinethazone
+Metocurine
+Potassium cation
+Tasosartan
+Amobarbital
+Butobarbital
+Hexobarbital
+Lithium cation
+Magnesium oxide
+Magnesium cation
+Cortisone acetate
+Digitoxin
+Magnesium salicylate
+Choline magnesium trisalicylate
+Methotrimeprazine
+Theobromine
+Nitroxoline
+Stepronin
+Methadyl acetate
+Antipyrine
+Glutethimide
+gamma-Hydroxybutyric acid
+Diamorphine
+Fencamfamin
+Ethylmorphine
+Camazepam
+Difenoxin
+Delorazepam
+Flunitrazepam
+Ethyl loflazepate
+Dihydrocodeine
+Cloxazolam
+Bromazepam
+Clotiazepam
+Chloral hydrate
+Fludiazepam
+Kaolin
+Dextroamphetamine
+Metamfetamine
+Metrizamide
+Phendimetrazine
+Sulfamerazine
+Sulfamethazine
+Liotrix
+Ursodeoxycholic acid
+Ketazolam
+Prazepam
+Tiaprofenic acid
+Lopinavir
+Meticillin
+Amyl Nitrite
+Erythrityl tetranitrate
+Aceprometazine
+Thiothixene
+Topiroxostat
+Benzophenone
+Equilin
+Cholic Acid
+Fusidic acid
+Resveratrol
+Oxitriptan
+Deoxycholic acid
+Doconexent
+Benzoic acid
+Palmitic Acid
+Citric acid
+Lactic acid
+Niflumic acid
+Thiotepa
+Estrone sulfate
+Febuxostat
+Omacetaxine mepesuccinate
+Vapreotide
+Ximelagatran
+Clevidipine
+Permethrin
+Lofexidine
+Ezogabine
+Lucanthone
+Crisaborole
+Cobimetinib
+Gallium nitrate
+Sodium stibogluconate
+Apremilast
+Obeticholic acid
+Cariprazine
+Sertindole
+Sulfathiazole
+Sulfadimethoxine
+Nylidrin
+Pentaerythritol tetranitrate
+Rimonabant
+Lasofoxifene
+Tapentadol
+Eflornithine
+Hexaminolevulinate
+Sitaxentan
+Dapagliflozin
+Doxercalciferol
+Armodafinil
+Isavuconazonium
+Safinamide
+Pasireotide
+Vilazodone
+Ethanolamine oleate
+Nitrous oxide
+Dabigatran etexilate
+Iobenguane
+Levonordefrin
+Methacholine
+Norelgestromin
+Potassium Iodide
+Aluminum hydroxide
+Calcium carbonate
+Sulfaphenazole
+Zaltoprofen
+Ketobemidone
+Tetryzoline
+Ammonium chloride
+Cabazitaxel
+Chenodeoxycholic acid
+Lanthanum carbonate
+Lodoxamide
+Mafenide
+Plicamycin
+Pyrvinium
+Phenylbutyric acid
+Triethylenetetramine
+Unoprostone
+Pipazethate
+Salicylamide
+Sulfamoxole
+Isothipendyl
+Nandrolone decanoate
+Roxatidine acetate
+Bopindolol
+Bupranolol
+Azilsartan medoxomil
+Ioflupane I-123
+Tesamorelin
+Gadoxetic acid
+Icosapent ethyl
+Dimethyl fumarate
+Radium Ra 223 dichloride
+Luliconazole
+Magaldrate
+Ifenprodil
+Hexetidine
+Fusafungine
+Flubendazole
+Floctafenine
+Etofibrate
+Epirizole
+Enviomycin
+Ditazole
+Dimetacrine
+Captodiame
+Canrenoic acid
+Butriptyline
+Brotizolam
+Bromopride
+Benzoctamine
+Aliskiren
+Suvorexant
+Eliglustat
+Efinaconazole
+Tavaborole
+Finafloxacin
+Avibactam
+Cannabidiol
+Corticorelin ovine triflutate
+Tasimelteon
+Palbociclib
+Potassium alum
+Tixocortol
+Podophyllin
+Difluocortolone
+Benzoyl peroxide
+Quinagolide
+Magnesium hydroxide
+Nitrous acid
+Eslicarbazepine acetate
+Zucapsaicin
+Medrogestone
+Potassium citrate
+Brexpiprazole
+Copper
+Technetium Tc-99m mebrofenin
+Technetium Tc-99m medronate
+Iron sucrose
+Ferric pyrophosphate
+Sodium chloride
+Technetium Tc-99m sestamibi
+Dasabuvir
+Lobeglitazone
+Pholcodine
+Limaprost
+Droxicam
+Tolfenamic acid
+Clonixin
+Blonanserin
+Methylene blue
+Pirlindole
+Strontium ranelate
+Picosulfuric acid
+Phenylacetic acid
+Eluxadoline
+Bismuth subcitrate potassium
+Choline C 11
+Activated charcoal
+Fimasartan
+Magnesium trisilicate
+Molsidomine
+Morniflumate
+Iodide I-131
+Talniflumate
+Ombitasvir
+Paritaprevir
+Butylscopolamine
+Zinc oxide
+Zinc sulfate
+Mersalyl
+Propoxycaine
+Tipiracil
+Pramocaine
+Hydroxyamphetamine
+Dipotassium phosphate
+Sodium phosphate, monobasic
+Glycerin
+Thiosulfuric acid
+Mequinol
+Titanium dioxide
+Methyl salicylate
+Sodium glycerophosphate
+Calcium citrate
+Chloroxylenol
+Calcium gluconate
+Chromium
+Butamben
+Lycopene
+Aluminum sulfate
+Hexylresorcinol
+Levomefolic acid
+Protocatechualdehyde
+Phenoxyethanol
+Methscopolamine
+Aluminum oxide
+Calcium Phosphate
+Selexipag
+Lesinurad
+Elbasvir
+Grazoprevir
+Levoleucovorin
+Normethadone
+Oxilofrine
+Isavuconazole
+Latanoprostene bunod
+Naldemedine
+Ribociclib
+Valbenazine
+Voxilaprevir
+Letermovir
+Brigatinib
+Copanlisib
+Ozenoxacin
+Calcium glubionate anhydrous
+Fluciclovine (18F)
+Levomenol
+Alclofenac
+Calcium lactate
+Trichloroethylene
+Almasilate
+Trolamine
+Lormetazepam
+Fenofibric acid
+Enasidenib
+Pibrentasvir
+Glecaprevir
+Dotatate gallium Ga-68
+Polymyxin B
